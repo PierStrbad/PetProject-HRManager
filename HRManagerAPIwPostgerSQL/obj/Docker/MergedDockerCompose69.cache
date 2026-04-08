@@ -1,0 +1,58 @@
+name: dockercompose3536298111255239151
+services:
+  hrm-backend:
+    build:
+      context: C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL
+      dockerfile: HRManagerAPIwPostgerSQL/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: https://+:443;http://+:80
+      ConnectionStrings__HRManagerAppCon: Server=host.docker.internal;Database=hrm_db;Port=5000;User Id=postgres;Password=postgres
+    image: hrm-backend
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 80
+        published: "6000"
+        protocol: tcp
+      - mode: ingress
+        target: 443
+        published: "6001"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\pst\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\pst\AppData\Roaming/Microsoft/UserSecrets
+        target: /root/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\pst\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\pst\AppData\Roaming/ASP.NET/Https
+        target: /root/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: volume
+        source: candidate-files
+        target: /home/filesystem
+        volume: {}
+networks:
+  default:
+    name: dockercompose3536298111255239151_default
+volumes:
+  candidate-files:
+    name: dockercompose3536298111255239151_candidate-files
+    driver: local

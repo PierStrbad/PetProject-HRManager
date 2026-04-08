@@ -1,0 +1,25 @@
+<main style="position: relative; display: flex; justify-content: center; align-items: center; height: 85%;">
+    <div class="container">
+        <div class="header">
+            <span id="text"><b>Login</b></span> 
+        </div>
+        <form [formGroup]="loginF">
+            <mat-form-field id="input-field" appearance="outline" [hideRequiredMarker]="true">
+                <mat-label> Username </mat-label>
+                <input matInput formControlName="AccountName" type="text"/>
+            </mat-form-field>
+            <mat-form-field id="input-field" appearance="outline" [hideRequiredMarker]="true">
+                <mat-label> Password </mat-label>
+                <input matInput formControlName="Password" [type]="hide() ? 'password' : 'text'"/>
+                <button type="button" mat-icon-button matSuffix
+                    (click)="clickEvent($event)" 
+                    [attr.aria-label]="'Hide password'"
+                    [attr.aria-pressed]="hide()">
+                    <mat-icon>{{hide() ? 'visibility_off' : 'visibility'}}</mat-icon>
+                </button>
+            </mat-form-field>
+        </form>
+        <button mat-flat-button class="btn" (click)="validateLogin()"> Login </button>
+        <a id="forgot-text" [routerLink]="['/reset']"> Forgot password? </a>
+    </div>
+</main>

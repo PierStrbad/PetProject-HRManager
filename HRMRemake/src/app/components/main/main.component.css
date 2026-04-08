@@ -1,0 +1,122 @@
+main {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: row;
+}
+
+.sideNav {
+    height: 100%;
+    position: fixed;
+    display: flex;
+    z-index: 10;
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+.sideNav .drawer-container {
+    background: linear-gradient(to top, #006DA4 10%, #006494 20%, #003554 70%);
+    height: 100%;
+    width: 58px;
+    position: relative;
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 85% 7.5% 7.5%;
+    place-items: center;
+}
+
+.sideNav .drawer-container #open-drawer-btn {
+    align-self: flex-start;
+    top: 1.5%;
+    position: relative;
+}
+.sideNav .drawer-container .icon-button { color: white; cursor: pointer; }
+.sideNav .drawer-container .icon-button:hover { color: lightgray; }
+
+.sideNav .drawer {
+    width: 0;
+    transform-origin: 0 50%;
+    background: rgb(246, 243, 240);
+    transition: .8s ease;
+    overflow: hidden;
+    position: relative;
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 85% 7.5% 7.5%;
+}
+
+.sideNav .drawer .tabs {
+    text-decoration: none;
+    list-style: none;
+    opacity: 0;
+    transition: opacity 2.2s ease;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.sideNav .drawer .tabs li:hover {
+    cursor: pointer;
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+
+.sideNav .drawer .lower-buttons {
+    cursor: pointer;
+    align-self: center;
+    justify-self: flex-end;
+    margin-right: 10%;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.sideNav .drawer .tabs.show { opacity: 1; }
+.sideNav .drawer.open {
+    width: 16em;
+    box-sizing: border-box;
+    padding-top: 5%;
+}
+
+.sideNav .drawer .lower-buttons:hover {
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+
+.main-content {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding-left: 7.5%;
+    padding-top: .85%;
+}
+
+#open-drawer-btn, #logout-btn, #person_icon{
+    color: white;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1250px) {
+    .main-content{
+        width: 100%;
+        padding-left: 8%;
+    }
+}
+
+@media screen and (min-width: 700px) and (max-width: 1024px) {
+    .main-content{
+        width: 100%;
+        padding-left: 12%;
+    }
+}
+
+@media screen and (min-width: 300px) and (max-width: 700px) {
+    .main-content{
+        width: 100%;
+        padding-left: 18%;
+    }
+}

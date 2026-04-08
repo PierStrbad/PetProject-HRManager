@@ -1,0 +1,299 @@
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.exe
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.deps.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.runtimeconfig.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MailKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MimeKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\NETCore.MailKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Npgsql.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\BouncyCastle.Crypto.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.AssemblyReference.cache
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfoInputs.cache
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfo.cs
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CoreCompileInputs.cache
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.HRManagerAPIwPostgerSQL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.build.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\scopedcss\bundle\HRManagerAPIwPostgerSQL.styles.css
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CopyComplete
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\refint\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.genruntimeconfig.cache
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\ref\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\pst\Desktop\HR Aplikacija\AngularLogInWebApp\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.exe
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.deps.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.runtimeconfig.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MailKit.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MimeKit.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\NETCore.MailKit.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Npgsql.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\BouncyCastle.Crypto.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.AssemblyReference.cache
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfoInputs.cache
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfo.cs
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CoreCompileInputs.cache
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.HRManagerAPIwPostgerSQL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.build.HRManagerAPIwPostgerSQL.props
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HRManagerAPIwPostgerSQL.props
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HRManagerAPIwPostgerSQL.props
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\scopedcss\bundle\HRManagerAPIwPostgerSQL.styles.css
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CopyComplete
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\refint\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.genruntimeconfig.cache
+C:\Users\bst\Desktop\HRManager_PostgeDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\ref\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.exe
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.deps.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.runtimeconfig.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MailKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MimeKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\NETCore.MailKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Npgsql.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\BouncyCastle.Crypto.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.AssemblyReference.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfoInputs.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfo.cs
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CoreCompileInputs.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.HRManagerAPIwPostgerSQL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.build.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\scopedcss\bundle\HRManagerAPIwPostgerSQL.styles.css
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CopyComplete
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\refint\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.genruntimeconfig.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\ref\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.exe
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.deps.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.runtimeconfig.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MailKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MimeKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\NETCore.MailKit.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Npgsql.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\BouncyCastle.Crypto.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.AssemblyReference.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfoInputs.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfo.cs
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CoreCompileInputs.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.HRManagerAPIwPostgerSQL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.build.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HRManagerAPIwPostgerSQL.props
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\scopedcss\bundle\HRManagerAPIwPostgerSQL.styles.css
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CopyComplete
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\refint\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.genruntimeconfig.cache
+C:\Users\pst\Desktop\HR Aplikacija\postgreDB\HRManager_PostgreDB\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\ref\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.exe
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.deps.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.runtimeconfig.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MailKit.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MimeKit.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\NETCore.MailKit.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Npgsql.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\BouncyCastle.Crypto.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.AssemblyReference.cache
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfoInputs.cache
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfo.cs
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CoreCompileInputs.cache
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.HRManagerAPIwPostgerSQL.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.build.HRManagerAPIwPostgerSQL.props
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HRManagerAPIwPostgerSQL.props
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HRManagerAPIwPostgerSQL.props
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\scopedcss\bundle\HRManagerAPIwPostgerSQL.styles.css
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\refint\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.genruntimeconfig.cache
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\ref\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\appsettings.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.exe
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.deps.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.runtimeconfig.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MailKit.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\MimeKit.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\NETCore.MailKit.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Npgsql.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\BouncyCastle.Crypto.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.AssemblyReference.cache
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfoInputs.cache
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.AssemblyInfo.cs
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.csproj.CoreCompileInputs.cache
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\scopedcss\bundle\HRManagerAPIwPostgerSQL.styles.css
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\refint\HRManagerAPIwPostgerSQL.dll
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.pdb
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.genruntimeconfig.cache
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\ref\HRManagerAPIwPostgerSQL.dll
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.staticwebassets.endpoints.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.sourcelink.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets\msbuild.HRManagerAPIwPostgerSQL.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\bst\Desktop\BartulFork\HRManagerRemakeWithPostgre\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManage.B81F55DF.Up2Date
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\bin\Debug\net6.0\HRManagerAPIwPostgerSQL.staticwebassets.endpoints.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManagerAPIwPostgerSQL.sourcelink.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\HRManage.B81F55DF.Up2Date
+C:\Users\pst\Desktop\HRManagerRemake\HRManagerAPIwPostgerSQL\HRManagerAPIwPostgerSQL\obj\Debug\net6.0\staticwebassets.build.json.cache

@@ -1,0 +1,18 @@
+#notification-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+#message {
+    font-size: 16px;
+    text-align: center;
+}
+
+#close-icon {
+    cursor: pointer;
+}
+
+#close-icon:hover {
+    color: red;
+}

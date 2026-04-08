@@ -1,0 +1,180 @@
+<header>
+    <div class="header-top">
+        <h2 id="header-text"> Update Page </h2>
+        <button mat-fab extended color="primary" (click)="this.router.navigateByUrl('/home-page/search')">
+            <mat-icon>arrow_back</mat-icon>
+            Back
+        </button>
+    </div>
+    <span id="description"> 
+        <p>
+            Welcome to the Update page. On this page you can see candidate info. You can also update information about candidate.
+        </p>
+        <p>
+            To update candidate you need to insert information you want to update and click submit.
+        </p>
+    </span>
+</header>
+<main *ngIf="candidate">
+    <div class="candidate-details">
+        <p id="details-heading"> Candidate Details </p>
+        <form id="candidate-form" [formGroup]="candidateF">
+            <div id="grid-one">
+                <div class="items">
+                    <mat-label> Firstname </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder="{{candidate[0].FirstName}}" formControlName="FirstName"/>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Occupation </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder="{{candidate[0].Occupation}}" formControlName="Occupation"/>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Lastname </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder="{{candidate[0].LastName}}" formControlName="LastName"/>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Employment: {{candidate[0].Employment}} </mat-label>
+                    <mat-form-field appearance="outline" >
+                        <mat-select formControlName="EmploymentStatus">
+                            <mat-option> - </mat-option>
+                            <mat-option value="employed"> Employed </mat-option>
+                            <mat-option value="unemployed"> Unemployed </mat-option>
+                        </mat-select>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Email </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder="{{candidate[0].Email}}" formControlName="Email"/>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Education Institution </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder="{{candidate[0].Educationinstitution}}" formControlName="EducationInstitution"/>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Date of Birth </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput [matDatepicker]="birth_picker" placeholder="{{candidate[0].Date_of_birth.slice(0, 10)}}" formControlName="DateOfBirth"/>
+                        <mat-datepicker-toggle matIconSuffix [for]="birth_picker"></mat-datepicker-toggle>
+                        <mat-datepicker #birth_picker></mat-datepicker>
+                    </mat-form-field>
+                </div>
+
+                <div class="items">
+                    <mat-label> Education </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder="{{candidate[0].Level_of_education}}" formControlName="Education"/>
+                    </mat-form-field>
+                </div>
+            </div>
+        </form>
+        <button type="button" mat-fab extended class="btn" id="add-candidate" (click)="updateCandidate()"><mat-icon id="check_candidate_icon">check_circle</mat-icon> Submit </button>
+    </div>
+
+    <div class="interview-details" *ngIf="haveInterview">
+        <div class="interview-span">
+            <span id="details-heading">Interview Details</span>
+        </div>
+        <mat-expansion-panel *ngFor="let interview of interviews; let i = index" class="interview-details-panel">
+            <mat-expansion-panel-header>
+              <mat-panel-title> <strong>{{interview.Position_interview}}</strong> </mat-panel-title>
+            </mat-expansion-panel-header>
+            <div class="panel-div">
+                <form [formGroup]="interviewF">
+                    <div id="grid-one">
+                        <div class="items">
+                            <mat-label> Position </mat-label>
+                            <mat-form-field appearance="outline">
+                                <input matInput placeholder="{{interview.Position_interview}}" formControlName="Position"/>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Date of Interview </mat-label>
+                            <mat-form-field appearance="outline">
+                                <input matInput [matDatepicker]="interview_picker" placeholder="{{interview.Date_of_interview.slice(0, 10)}}" formControlName="DateOfInterview"/>
+                                <mat-datepicker-toggle matIconSuffix [for]="interview_picker"></mat-datepicker-toggle>
+                                <mat-datepicker #interview_picker></mat-datepicker>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Date of Application </mat-label>
+                            <mat-form-field appearance="outline">
+                                <input matInput [matDatepicker]="application_picker" placeholder="{{interview.Date_of_application_interview.slice(0, 10)}} " formControlName="DateOfApplication"/>
+                                <mat-datepicker-toggle matIconSuffix [for]="application_picker"></mat-datepicker-toggle>
+                                <mat-datepicker #application_picker></mat-datepicker>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Candidate Grade: {{interview.Grade_interview}} </mat-label>
+                            <mat-form-field appearance="outline">
+                                <mat-select formControlName="CandidateGrade">
+                                    <mat-option> - </mat-option>
+                                    <mat-option value="A"> A </mat-option>
+                                    <mat-option value="B"> B </mat-option>
+                                    <mat-option value="C"> C </mat-option>
+                                    <mat-option value="D"> D </mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Interests </mat-label>
+                            <mat-form-field id="item-1" appearance="outline">
+                                <textarea matInput rows="1" placeholder="{{interview.Interests_interview}}" formControlName="Interests"></textarea>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Comment </mat-label>
+                            <mat-form-field id="item-2" appearance="outline">
+                                <textarea matInput rows="4" placeholder="{{interview.Comment_interview}}"  formControlName="Comment"></textarea>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Employed: {{interview.Employment_interview}} </mat-label>
+                            <mat-form-field appearance="outline">
+                                <mat-select  [(value)]="selected" formControlName="Employed" (selectionChange)="changeInputState()">
+                                    <mat-option> - </mat-option>
+                                    <mat-option value="NO"> NO </mat-option>
+                                    <mat-option value="YES"> YES </mat-option>
+                                </mat-select>
+                            </mat-form-field>
+                        </div>
+
+                        <div class="items">
+                            <mat-label> Start of Employment </mat-label>
+                            <mat-form-field appearance="outline">
+                                <input matInput [matDatepicker]="start_picker" placeholder="{{interview.Date_of_employment_interview ? interview.Date_of_employment_interview.slice(0, 10) : 'N/A'}}" formControlName="StartOfEmployment"/>
+                                <mat-datepicker-toggle matIconSuffix [for]="start_picker"></mat-datepicker-toggle>
+                                <mat-datepicker #start_picker></mat-datepicker>
+                            </mat-form-field>
+                        </div>
+                    </div>
+                </form>
+                <button type="button" mat-fab extended class="btn" id="add-interview" (click)="updateInterview(interview.Id)"><mat-icon id="check_interview_icon">check_circle</mat-icon> Submit </button>
+                <button type="button" mat-fab extended id="add-candidate" (click)="deleteInterview(interview.Id)" style="background-color: red; margin-left: 10px;"><mat-icon id="check_candidate_icon">delete</mat-icon> Delete </button>
+            </div>
+        </mat-expansion-panel>
+    </div>
+
+    <button type="button" mat-fab extended class="btn" id="add-candidate" (click)="deleteCandidate(candidate[0].Id)" style="background-color: red;"><mat-icon id="check_candidate_icon">delete</mat-icon> Delete </button>
+</main>

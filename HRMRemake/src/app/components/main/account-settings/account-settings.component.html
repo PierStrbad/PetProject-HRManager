@@ -1,0 +1,68 @@
+<header>
+    <h2 id="header-text"> Account Settings </h2>
+    <span id="description">
+        <p>
+            In the settings window you can change your account information. If you wish to change the password of your account you will recieve a request code via email.
+        </p>
+    </span>
+</header>
+
+<main>
+    <div class="container">
+        <form id="account-form" [formGroup]="accountForm">
+            <div id="grid-one">
+                <div class="items" id=#item-1>
+                    <mat-label> First Name </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder={{this.accountData.FirstName}} formControlName="FirstName" />
+                    </mat-form-field>
+                </div>
+                <div class="items" id="item-2">
+                    <mat-label> Last Name </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder={{this.accountData.LastName}} formControlName="LastName" />
+                    </mat-form-field>
+                </div>
+                <div class="items" id="item-3">
+                    <mat-label> Account Name </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder={{this.accountData.AccountName}} formControlName="AccountName" />
+                    </mat-form-field>
+                </div>
+                <div class="items" id="item-4">
+                    <mat-label> Account Email </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput placeholder={{this.accountData.AccountEmail}} formControlName="AccountEmail" />
+                    </mat-form-field>
+                </div>
+            </div>
+        </form>
+        <button type="button" mat-fab extended class="btn" (click)="Update()"> Update Information </button>
+        <hr style="margin-top: 2%; margin-bottom: 2%;">
+        <!-- The password is going to requiere a code sent via email -->
+        <div id="change-password-button">
+            <p style="font-size: 16px;"> Do you want to change the password? </p>
+            <mat-slide-toggle [(ngModel)]="isChecked" (toggleChange)="setPasswordInput()" class="example-margin"> </mat-slide-toggle>
+        </div>
+        <form id="account-form" [formGroup]="accountPasswordForm">
+            <div id="grid-two">
+                <div class="items">
+                    <mat-label> Old Password </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input matInput formControlName="OldPassword"/>
+                    </mat-form-field>
+                </div>
+                <div class="items">
+                    <mat-label> New Password </mat-label>
+                    <mat-form-field appearance="outline">
+                        <input #newPassword matInput formControlName="NewPassword" />
+                        <mat-hint>Minimun password length is 8 characters</mat-hint>
+                        <mat-hint align="end">{{newPassword.value.length}}</mat-hint>
+                    </mat-form-field>
+                </div>
+            </div>
+        </form>
+        <button type="button" mat-fab extended class="btn" id="change-password" (click)="changePassword()" [disabled]="!isChecked"> Change Password </button>
+    </div>
+
+</main>

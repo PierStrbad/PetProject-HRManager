@@ -1,0 +1,130 @@
+main { align-items: center; }
+
+main #main-top-text {
+    font-size: 18px;
+    left: 5%;
+}
+
+main #account-form {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+main #account-form #grid-one {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 30px;
+}
+
+main #account-form .items {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+main #account-form mat-label {
+    opacity: .75;
+    margin-bottom: .7%;
+}
+
+main #account-form mat-form-field {
+    width: 100%;
+}
+
+main #change-password-button {
+    position: relative;
+    margin-bottom: 1%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+main #account-form #grid-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    column-gap: 30px;
+}
+
+main .container {
+    box-sizing: border-box;
+    padding: 2%;
+    width: 70%;
+    height: auto;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    border-radius: 1em;
+}
+
+main .container .btn {
+    background-color: #003554;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1250px) {
+    header{
+        padding-right: 20px;
+    }
+}
+
+@media screen and (min-width: 700px) and (max-width: 1024px) {
+    header{
+        padding-right: 20px;
+    }
+
+    header #header-text{
+        font-size: 1.8em;
+    }
+
+    header #description{
+        font-size: 1.1em;
+        margin-bottom: 20px;
+        padding-right: 5%;
+    }
+
+    main #account-form #grid-one, main #account-form #grid-two{
+        grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    }
+
+    main .btn{
+        margin-bottom: 15px;
+    }
+
+    main #change-password{
+        margin-bottom: 5px;
+        margin-top: 30px;
+    }
+}
+
+@media screen and (min-width: 300px) and (max-width: 700px) {
+    header{
+        padding-right: 20px;
+    }
+    
+    header #header-text{
+        font-size: 2em;
+    }
+
+    header #description{
+        font-size: 1.2em;
+        margin-bottom: 20px;
+    }
+
+    main .container{
+        width: 90%;
+        padding: 15px;
+    }
+
+    main #account-form #grid-one, main #account-form #grid-two{
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    }
+
+    main .btn{
+        margin-bottom: 15px;
+    }
+
+    main #change-password{
+        margin-bottom: 5px;
+        margin-top: 30px;
+    }
+}

@@ -1,0 +1,97 @@
+.container {
+    width: calc(35% - 8em);
+    position: relative;
+    display: grid;
+    grid-template-rows: 1fr 2fr 1fr;
+    place-items: center;
+    box-sizing: border-box;
+}
+
+.container .header {
+    font-size: 26px;
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.container .header::after {
+    content: '';
+    position: absolute;
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    width: 200px;
+    height: 2.5px;
+    bottom: -10px;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.container form {
+    width: 80%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    place-items: center;
+    gap: 10px;
+    margin-bottom: -10px;
+}
+
+.container form #input-field { width: 100%; }
+
+.container .btn {
+    transition: .3s;
+    background: linear-gradient(to left, rgba(63,94,251,1) 100%, rgba(252,70,107,1) 0%);
+    color: white
+}
+
+.container .btn:hover {
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    transform: scale(1.1);
+}
+
+.container #forgot-text {
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+}
+
+.container #forgot-text:hover {
+    cursor: pointer;
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.container #forgot-text::after {
+    content: '';
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    width: 0;
+    height: 2px;
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    transform-origin: 50% 50%;
+    transition: 1s ease;
+}
+
+.container #forgot-text:hover::after {
+    width: 150px;
+}
+
+.custom-container .mat-dialog-container {
+    border-radius: 20px !important;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1250px) {
+    .container { width: calc(40% - 5em); }
+}
+
+@media screen and (max-width: 1024px) {
+    .container { width: calc(35% + 1em); }
+}
+
+@media screen and (max-width: 700px) {
+    .container { width: calc(50% + 10em); }
+}

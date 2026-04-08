@@ -1,0 +1,131 @@
+<header>
+    <h2 id="header-text"> Candidate Page </h2>
+    <span id="description"> 
+        <p>
+            Welcome to the Candidate page. Here you can add a candidate and an interview for a specific candidate.
+        </p> 
+    </span>
+</header>
+<main>
+    <div class="candidate-details">
+        <p id="details-heading"> Candidate Details </p>
+        <form [formGroup]="candidateF">
+            <mat-form-field appearance="outline">
+                <mat-label> First Name </mat-label>
+                <input matInput formControlName="FirstName" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Occupation </mat-label>
+                <input matInput formControlName="Occupation" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Last Name </mat-label>
+                <input matInput formControlName="LastName" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Employment </mat-label>
+                <mat-select formControlName="EmploymentStatus">
+                    <mat-option> - </mat-option>
+                    <mat-option value="employed"> Employed </mat-option>
+                    <mat-option value="unemployed"> Unemployed </mat-option>
+                </mat-select>
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Email </mat-label>
+                <input matInput formControlName="Email" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Education Institution </mat-label>
+                <input matInput formControlName="EducationInstitution" />
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Date of Birth </mat-label>
+                <input matInput [matDatepicker]="birth_picker" formControlName="DateOfBirth" placeholder="MM/DD/YYYY"/>
+                <mat-datepicker-toggle matIconSuffix [for]="birth_picker"></mat-datepicker-toggle>
+                <mat-datepicker #birth_picker></mat-datepicker>
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+                <mat-label> Education </mat-label>
+                <input matInput formControlName="Education"/>
+            </mat-form-field>
+        </form>
+        <input type="file" #fileInput id="file" (change)="displayFiles($event)" class="hidden" multiple />
+        <div class="fileButtons">
+            <button for="fileInput" type="button" mat-fab extended class="btn" id="upload" (click)="fileInput.click()"><mat-icon>upload_file</mat-icon> Attach File </button>
+            <button type="button" [disabled]="clearFiles" mat-icon-button (click)="clearList()"><mat-icon>close</mat-icon></button>
+        </div>
+        <ul *ngFor="let file of files">
+            <li> File: {{file}} </li>
+        </ul>
+        <button type="button" mat-fab extended class="btn" id="add-candidate" (click)="validateCandidateForm(fileInput.files)"><mat-icon id="check_candidate_icon">check_circle</mat-icon> Add </button>
+    </div>
+    <div class="interview-details">
+        <div class="interview-span">
+            <span id="details-heading">Interview Details</span>
+            <span id="note">Interview is not required*</span>
+        </div>
+        <form [formGroup]="interviewF">
+            <div class="candidate-info-form">
+                <mat-form-field appearance="outline">
+                    <mat-label> Candidate Name </mat-label>
+                    <input matInput formControlName="FullName" />
+                </mat-form-field>
+                <mat-form-field appearance="outline">
+                    <mat-label> Email </mat-label>
+                    <input matInput formControlName="Email" />
+                </mat-form-field>
+            </div>
+            <div class="interview-form">
+                <mat-form-field appearance="outline">
+                    <mat-label> Position </mat-label>
+                    <input matInput formControlName="Position" />
+                </mat-form-field>
+                <mat-form-field appearance="outline">
+                    <mat-label> Date of Interview </mat-label>
+                    <input matInput [matDatepicker]="interview_picker" formControlName="DateOfInterview" placeholder="MM/DD/YYYY" />
+                    <mat-datepicker-toggle matIconSuffix [for]="interview_picker"></mat-datepicker-toggle>
+                    <mat-datepicker #interview_picker></mat-datepicker>
+                </mat-form-field>
+                <mat-form-field appearance="outline">
+                    <mat-label> Date of Application </mat-label>
+                    <input matInput [matDatepicker]="application_picker" formControlName="DateOfApplication" placeholder="MM/DD/YYYY" />
+                    <mat-datepicker-toggle matIconSuffix [for]="application_picker"></mat-datepicker-toggle>
+                    <mat-datepicker #application_picker></mat-datepicker>
+                </mat-form-field>
+                <mat-form-field appearance="outline">
+                    <mat-label> Candidate Grade </mat-label>
+                    <mat-select formControlName="CandidateGrade">
+                        <mat-option> - </mat-option>
+                        <mat-option value="A"> A </mat-option>
+                        <mat-option value="B"> B </mat-option>
+                        <mat-option value="C"> C </mat-option>
+                        <mat-option value="D"> D </mat-option>
+                    </mat-select>
+                </mat-form-field>
+                <mat-form-field id="item-1" appearance="outline">
+                    <mat-label> Interests </mat-label>
+                    <textarea matInput formControlName="Interests" rows="1" placeholder="Ex. C++, game design, AI, Rust..."></textarea>
+                </mat-form-field>
+                <mat-form-field id="item-2" appearance="outline">
+                    <mat-label> Comment </mat-label>
+                    <textarea matInput formControlName="Comment" rows="4" placeholder="Ex. Candidate has some perks and flaws..."></textarea>
+                </mat-form-field>
+                <mat-form-field appearance="outline">
+                    <mat-label> Employed </mat-label>
+                    <mat-select [(value)]="selected" formControlName="Employed" (selectionChange)="changeInputState()">
+                        <mat-option> - </mat-option>
+                        <mat-option value="NO"> NO </mat-option>
+                        <mat-option value="YES"> YES </mat-option>
+                    </mat-select>
+                </mat-form-field>
+                <mat-form-field appearance="outline">
+                    <mat-label> Start of Employment </mat-label>
+                    <input matInput [matDatepicker]="start_picker" formControlName="StartOfEmployment" placeholder="MM/DD/YYYY" />
+                    <mat-datepicker-toggle matIconSuffix [for]="start_picker"></mat-datepicker-toggle>
+                    <mat-datepicker #start_picker></mat-datepicker>
+                </mat-form-field>
+            </div>
+        </form>
+        <button type="button" mat-fab extended class="btn" id="add-interview" (click)="validateInterview()"><mat-icon id="check_interview_icon">check_circle</mat-icon> Add </button>
+    </div>
+</main>

@@ -1,0 +1,31 @@
+
+<main>
+    <div class="sideNav">
+        <div class="drawer">
+            <div class="upper">
+                <ul class="tabs" id="upper-tabs">
+                    <li (click)="changeTab($event, 'candidate')"> Add a Candidate </li>
+                    <br>
+                    <br>
+                    <li (click)="changeTab($event, 'search')"> Search for Candidates </li>
+                    <br>
+                    <br>
+                    <li *ngIf="accountServ.isAccountAdmin()" (click)="changeTab($event, 'users')"> User Controls </li>
+                </ul>
+            </div>
+            <span class="lower-buttons" (click)="changeTab($event, 'account-settings')"> Account settings </span>
+            <span class="lower-buttons" (click)="logout()"> Logout </span>
+        </div>
+        <div class="drawer-container">
+            <span class="icon-button" id="open-drawer-btn" (click)="toggleDrawer()"><mat-icon> sync_alt </mat-icon></span>
+            <span class="icon-button" id="person_icon" (click)="changeTab($event, 'account-settings')"><mat-icon id="settings-icon"> person </mat-icon></span>
+            <span class="icon-button" id="logout-btn" (click)="logout()"><mat-icon> logout </mat-icon></span>
+        </div>
+    </div>
+    <div class="main-content">
+        <!-- 
+            You can have some content here, but do you realy need it!
+        -->
+        <router-outlet />
+    </div>
+</main>

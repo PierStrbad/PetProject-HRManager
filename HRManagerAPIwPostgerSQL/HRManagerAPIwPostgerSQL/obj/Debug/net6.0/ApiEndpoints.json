@@ -1,0 +1,438 @@
+[
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "RemoveAccount",
+    "RelativePath": "api/Account",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "account_id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "AuthenticateAccount",
+    "RelativePath": "api/Account/AuthenticateAccount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountDetails",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Account.DTOs.AccountModelDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "ChangePermission",
+    "RelativePath": "api/Account/ChagePermission",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "account_id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "permissionValue",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "CreateUser",
+    "RelativePath": "api/Account/create-user",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "role_level",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "GetSendingMail",
+    "RelativePath": "api/Account/GeSendingMail",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "GetAccountData",
+    "RelativePath": "api/Account/GetAccount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "GetAllUsersWithRole",
+    "RelativePath": "api/Account/GetAllUsersWithRole",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "GetAllUsers",
+    "RelativePath": "api/Account/GetUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "LogoutAccount",
+    "RelativePath": "api/Account/LogoutAccount",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "ChangePassword",
+    "RelativePath": "api/Account/password/change",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Account.Models.PasswordChangeModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "ResetPassword",
+    "RelativePath": "api/Account/password/reset",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Account.Models.PasswordResetModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "RefreshAccountToken",
+    "RelativePath": "api/Account/Refresh",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountToken",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Account.DTOs.TokenModelDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "RequestCode",
+    "RelativePath": "api/Account/request-code",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountEmail",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "SendTestMessage",
+    "RelativePath": "api/Account/test-message",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "recieverInfo",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.EmailSender.Model.EmailInformation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "UpdateAccountInfo",
+    "RelativePath": "api/Account/UpdateAccount",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountInfo",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Account.DTOs.AccountModelDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController",
+    "Method": "UpdateSendingMail",
+    "RelativePath": "api/Account/UpdateSendingMail",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "passwordRequest",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Account.AccountController\u002BPasswordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateDataController",
+    "Method": "DeleteCandidate",
+    "RelativePath": "api/CandidateData",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateDataController",
+    "Method": "GetCandidateInfo",
+    "RelativePath": "api/CandidateData/CandidateInfo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "candidateID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateDataController",
+    "Method": "CreateCandidate",
+    "RelativePath": "api/CandidateData/CreateCandidate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "response",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Candidate.Services.CreateCandidateInfo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateDataController",
+    "Method": "SearchCandidates",
+    "RelativePath": "api/CandidateData/SearchCandidates",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Candidate.DTOs.SearchInputDTO",
+        "IsRequired": true
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateDataController",
+    "Method": "UpdateCandidate",
+    "RelativePath": "api/CandidateData/UpdateCandidate",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "candidateID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "candidate",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Candidate.DTOs.CandidateModelDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateFilesController",
+    "Method": "GetFileById",
+    "RelativePath": "api/CandidateFiles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Candidate.CandidateFilesController",
+    "Method": "Upload",
+    "RelativePath": "api/CandidateFiles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Interview.InterviewController",
+    "Method": "CretaeInterview",
+    "RelativePath": "api/Interview",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "interview",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Interview.DTOS.InterviewModelDTO",
+        "IsRequired": true
+      },
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Interview.InterviewController",
+    "Method": "DeleteInterview",
+    "RelativePath": "api/Interview",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Interview.InterviewController",
+    "Method": "GetAllCandidateInterview",
+    "RelativePath": "api/Interview/CandidateInterview",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "candidateID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRManagerAPIwPostgerSQL.Entities.Interview.InterviewController",
+    "Method": "UpdateInterview",
+    "RelativePath": "api/Interview/UpdateInterview",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "interviews",
+        "Type": "HRManagerAPIwPostgerSQL.Entities.Interview.DTOS.InterviewModelDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

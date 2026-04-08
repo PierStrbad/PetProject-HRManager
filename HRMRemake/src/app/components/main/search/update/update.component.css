@@ -1,0 +1,189 @@
+header {
+    margin-bottom: 2%;
+}
+
+header .header-top {
+    max-width: 95%;
+    display: flex;
+    justify-content: space-between;
+}
+
+header #header-text {
+    width: max-content;
+    background: linear-gradient(to left, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.2;
+    font-size: 36px;
+}
+
+header #description {
+    position: relative;
+    font-size: 20px;
+    font-weight: 400;
+    left: 1%;
+}
+
+main .candidate-details {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: flex-start;
+    margin-bottom: 5%;
+    margin-top: 30px;
+}
+
+main #details-heading {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+main .candidate-details form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(4, auto);
+    column-gap: 15px;
+}
+
+main .candidate-details .btn {
+    transition: .3s;
+    background: linear-gradient(to left, #003554 100%, rgba(252,70,107,1) 0%);
+} 
+
+main .candidate-details .btn:hover {
+    transition: .2s;
+    background: linear-gradient(to right, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+}
+
+main .candidate-details #add-candidate { 
+    align-self: flex-end; 
+}
+
+main .interview-details {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+main .interview-details .interview-span {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+main .interview-details form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+main .interview-details .btn {
+    transition: .3s;
+    background: linear-gradient(to left, #003554 100%, rgba(252,70,107,1) 0%);
+}
+
+main .interview-details .btn:hover {
+    transition: .2s;
+    background: linear-gradient(to right, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);
+}
+
+main .interview-details #add-interview { 
+    align-self: flex-end; 
+    width: max-content;
+}
+
+main .candidate-details{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+main .interview-details .interview-details-panel{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#grid-one{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 30px;
+}
+
+.items{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+mat-expansion-panel{
+    margin-bottom: 20px;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1250px) {
+    header{
+        padding-right: 20px;
+    }
+}
+
+@media screen and (min-width: 700px) and (max-width: 1024px) {
+    header{
+        padding-right: 20px;
+    }
+
+    header #header-text{
+        font-size: 1.8em;
+    }
+
+    header #description{
+        font-size: 1.1em;
+        margin-bottom: 20px;
+        padding-right: 5%;
+    }
+
+    main .interview-details{
+        width: 70%;
+    }
+    
+    main .interview-details .interview-details-panel .panel-div form #grid-one
+    {
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    } 
+}
+
+@media screen and (min-width: 300px) and (max-width: 700px) {
+    header{
+        padding-right: 20px;
+    }
+    
+    header #header-text{
+        font-size: 2em;
+    }
+
+    header #description{
+        font-size: 1.2em;
+        margin-bottom: 20px;
+    }
+
+    main .candidate-details form #grid-one,
+    main .interview-details .interview-details-panel .panel-div form #grid-one
+    {
+        grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    }
+
+    main .candidate-details button{
+        margin-bottom: 30px;
+    }
+
+    main .interview-details{
+        width: 90%;
+    }
+}

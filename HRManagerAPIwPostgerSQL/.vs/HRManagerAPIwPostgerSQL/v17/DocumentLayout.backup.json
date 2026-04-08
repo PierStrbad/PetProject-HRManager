@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\candidate\\candidatefilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\candidate\\candidatefilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremake\\hrmanagerapiwpostgersql\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\launchSettings.json",
+              "RelativeDocumentMoniker": "launchSettings.json",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\launchSettings.json",
+              "RelativeToolTip": "launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-02T08:04:54.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Program.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Program.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Program.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:08:39.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\appsettings.json",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\appsettings.json",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\appsettings.json",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-01T09:01:53.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CandidateFilesController.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T08:11:55.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "docker-compose.dcproj",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-01T07:56:51.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-07-01T07:47:41.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "docker-compose.override.yml",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\docker-compose.override.yml",
+              "RelativeDocumentMoniker": "docker-compose.override.yml",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemake\\HRManagerAPIwPostgerSQL\\docker-compose.override.yml",
+              "RelativeToolTip": "docker-compose.override.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-07-01T07:43:47.367Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "o9qExLwX2wjLahfDLmgLnlfMvJ4dKhW63BKyL6dPThs=",
+  "Source": "HRManagerAPIwPostgerSQL",
+  "BasePath": "_content/HRManagerAPIwPostgerSQL",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

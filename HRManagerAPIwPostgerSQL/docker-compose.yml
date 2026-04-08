@@ -1,0 +1,10 @@
+services:
+  hrm-backend:
+    image: ${DOCKER_REGISTRY-}hrm-backend
+    build:
+      context: .
+      dockerfile: HRManagerAPIwPostgerSQL/Dockerfile
+
+volumes:
+  candidate-files:
+    driver: local

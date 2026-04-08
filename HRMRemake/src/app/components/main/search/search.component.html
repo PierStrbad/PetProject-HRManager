@@ -1,0 +1,184 @@
+<header>
+    <h2 id="header-text"> Search Page </h2>
+    <span id="description"> 
+        <p>
+            Welcome to the Search page. Here you can search for a specific candidate by their information or by interview information.<br> And you can click on a candidate inside the table to
+            update information regarding that candidate and/or the interview.
+        </p>
+    </span>
+</header>
+<main>
+    <mat-form-field class="search-input" appearance="outline">
+        <span matTextPrefix id="search-icon"><mat-icon> search </mat-icon> &nbsp;</span>
+        <input type="text" matInput (keyup)="executeSearch($event)" (focus)="this.expandSearchPanel = true;" placeholder="Search" [value]="searchParameter()" #input/>
+        <a matTextSuffix class="clear-icon" (click)="clearInput($event)"><mat-icon>refresh</mat-icon></a>
+    </mat-form-field>
+    <mat-accordion class="search-panel" [hidden]="!expandSearchPanel">
+        <mat-expansion-panel [expanded]="expandSearchPanel" hideToggle>
+            <h2> Search by: </h2>
+            <div class="main-panel-content">
+                <div class="main-inputs">
+                    <mat-form-field appearance="outline" id="candidate-grade">
+                        <mat-label> Candidate Grade </mat-label>
+                        <mat-select [(ngModel)]="selectedGradeValue" (selectionChange)="gradeOption($event)">
+                            <mat-option> - </mat-option>
+                            <mat-option value="A"> A </mat-option>
+                            <mat-option value="B"> B </mat-option>
+                            <mat-option value="C"> C </mat-option>
+                            <mat-option value="D"> D </mat-option>
+                        </mat-select>
+                    </mat-form-field>
+                    <mat-label> Date of Application </mat-label>
+                    <form #applicationForm="ngForm" (ngSubmit)="onApplicationDateSubmit(applicationForm)" id="application-date-form" [formGroup]="searchByApplicationForm">
+                        <mat-form-field appearance="outline" class="test">
+                            <mat-label>From</mat-label>
+                            <input matInput [matDatepicker]="from_application_date" formControlName="FromDate" placeholder="MM/DD/YYYY" required="false"/>
+                            <mat-datepicker-toggle matIconSuffix [for]="from_application_date"></mat-datepicker-toggle>
+                            <mat-datepicker #from_application_date></mat-datepicker>
+                        </mat-form-field>
+                        <mat-form-field appearance="outline">
+                            <mat-label>To</mat-label>
+                            <input matInput [matDatepicker]="to_application_date" formControlName="ToDate" placeholder="MM/DD/YYYY" required="false"/>
+                            <mat-datepicker-toggle matIconSuffix [for]="to_application_date"></mat-datepicker-toggle>
+                            <mat-datepicker #to_application_date></mat-datepicker>
+                        </mat-form-field>
+                        <button type="submit" mat-icon-button>
+                            <mat-icon style="color: rgba(63,94,251,1)"> search </mat-icon>
+                        </button>
+                    </form>
+                    <mat-label> Date of Interview </mat-label>
+                    <form #interviewForm="ngForm" (ngSubmit)="onInterviewDateSubmit(interviewForm)" id="interview-date-form" [formGroup]="searchByInterviewForm">
+                        <mat-form-field appearance="outline">
+                            <mat-label>From</mat-label>
+                            <input matInput [matDatepicker]="from_interview_date" formControlName="FromDate" placeholder="MM/DD/YYYY" required="false"/>
+                            <mat-datepicker-toggle matIconSuffix [for]="from_interview_date"></mat-datepicker-toggle>
+                            <mat-datepicker #from_interview_date></mat-datepicker>
+                        </mat-form-field>
+                        <mat-form-field appearance="outline">
+                            <mat-label>To</mat-label>
+                            <input matInput [matDatepicker]="to_interview_date" formControlName="ToDate" placeholder="MM/DD/YYYY" required="false"/>
+                            <mat-datepicker-toggle matIconSuffix [for]="to_interview_date"></mat-datepicker-toggle>
+                            <mat-datepicker #to_interview_date></mat-datepicker>
+                        </mat-form-field>
+                        <button type="submit" mat-icon-button>
+                            <mat-icon style="color: rgba(63,94,251,1);"> search </mat-icon>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </mat-expansion-panel>
+    </mat-accordion>
+    <div class="search-list">
+        @if (isLoadingResults()) {
+            <div class="example-loading-shade">
+              @if (isLoadingResults()) {
+                <mat-spinner></mat-spinner>
+              }
+            </div>
+          }
+        <table mat-table [dataSource]="dataSource" class="mat-elevation-z8 candidate-table" multiTemplateDataRows>
+            <ng-container matColumnDef="fullName" sticky>
+                <th mat-header-cell *matHeaderCellDef> Full Name </th>
+                <td mat-cell *matCellDef="let element"> {{element.Firstname}} {{element.Lastname}} </td>
+            </ng-container>
+            <ng-container matColumnDef="email">
+                <th mat-header-cell *matHeaderCellDef> Email </th>
+                <td mat-cell *matCellDef="let element"> {{element.Email}} </td>
+            </ng-container>
+            <ng-container matColumnDef="occupation">
+                <th mat-header-cell *matHeaderCellDef> Occupation</th>
+                <td mat-cell *matCellDef="let element"> {{element.Occupation}} </td>
+            </ng-container>
+            <ng-container matColumnDef="education">
+                <th mat-header-cell *matHeaderCellDef> Education </th>
+                <td mat-cell *matCellDef="let element"> {{element.Level_of_education}} </td>
+            </ng-container>
+            <ng-container matColumnDef="employment">
+                <th mat-header-cell *matHeaderCellDef> Employment </th>
+                <td mat-cell *matCellDef="let element"> {{element.Employment}} </td>
+            </ng-container>
+            <ng-container matColumnDef="download">
+                <th mat-header-cell *matHeaderCellDef style="text-align: center;"> Download Files </th>
+                <td mat-cell *matCellDef="let element" style="text-align: center;"> <button mat-icon-button class="download-button" (click)="downloadFiles(element.Id, element.Firstname + element.Lastname + '.zip'); $event.stopPropagation();"><mat-icon> download </mat-icon></button> </td>
+            </ng-container>
+            <ng-container matColumnDef="delete">
+                <th mat-header-cell *matHeaderCellDef style="text-align: center;"> Remove </th>
+                <td mat-cell *matCellDef="let element" style="text-align: center;"> <button mat-icon-button class="delete-button" (click)="removeCandidate(element.Id); $event.stopPropagation();"><mat-icon> delete </mat-icon></button> </td>
+            </ng-container>
+
+            <ng-container matColumnDef="interviews">
+                <th mat-header-cell *matHeaderCellDef aria-label="row actions">&nbsp;</th>
+                <td mat-cell *matCellDef="let element">
+                <button class="expand-button" mat-icon-button aria-label="expand row" (click)="(expandedInterviews = expandedInterviews === element ? null : element); $event.stopPropagation()">
+                    @if (expandedInterviews === element) {
+                        <mat-icon>keyboard_arrow_up</mat-icon>
+                    } @else {
+                        <mat-icon>keyboard_arrow_down</mat-icon>
+                    }
+                </button>
+                </td>
+            </ng-container>
+
+            <ng-container matColumnDef="expandedDetail">
+                <td mat-cell *matCellDef="let element" [attr.colspan]="columnsToDisplayWithExpand.length">
+                    <div class="interview-details" [@interviewsExpand]="element == expandedInterviews ? 'expanded' : 'collapsed'">
+                        <!-- This is where the interview details go -->
+                        <div class="interview-container">
+                            <table mat-table [dataSource]="element.Interviews" class="interview-table">
+                                <ng-container matColumnDef="position">
+                                    <th mat-header-cell *matHeaderCellDef> Position </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.Position}} </td>
+                                </ng-container>
+                                <ng-container matColumnDef="grade">
+                                    <th mat-header-cell *matHeaderCellDef> Grade </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.Grade}} </td>
+                                </ng-container>
+                                <ng-container matColumnDef="applicationDate">
+                                    <th mat-header-cell *matHeaderCellDef> Application Date </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.Date_of_application}} </td>
+                                </ng-container>
+                                <ng-container matColumnDef="interviewDate">
+                                    <th mat-header-cell *matHeaderCellDef> Interview Date </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.Date_of_interview}} </td>
+                                </ng-container>
+                                <ng-container matColumnDef="employmentDate">
+                                    <th mat-header-cell *matHeaderCellDef> Employment Date </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.Date_of_employment}} </td>
+                                </ng-container>
+                                <ng-container matColumnDef="employment">
+                                    <th mat-header-cell *matHeaderCellDef> Employment </th>
+                                    <td mat-cell *matCellDef="let element"> {{element.Employment}} </td>
+                                </ng-container>
+                                    
+                                <tr mat-header-row *matHeaderRowDef="interviewDisplayedColumns"></tr>
+                                <tr mat-row *matRowDef="let row; columns: interviewDisplayedColumns;"></tr>
+                            </table>
+                        </div>
+                    </div>
+                </td>
+            </ng-container>
+
+            <tr mat-header-row *matHeaderRowDef="columnsToDisplayWithExpand"></tr>
+            <tr mat-row *matRowDef="let element; columns: columnsToDisplayWithExpand;" 
+                class="element-row"
+                [class.expanded-row]="expandedInterviews === element"
+                (click)="sentIDData(element.Id); expandedInterviews = expandedInterviews === element ? null : element">
+            </tr>
+            <tr mat-row *matRowDef="let row; columns: ['expandedDetail']" class="detail-row">
+
+            <tr class="mat-row" *matNoDataRow>
+                <td class="mat-cell" colspan="4"> No data matching the filter</td>
+            </tr>
+        </table>
+    </div>
+
+    <mat-paginator
+        [pageSize]="pageSize"
+        [pageIndex]="currentPage"
+        [length]="totalItems"
+        [pageSizeOptions]="[5, 10, 15, 20]"
+        (page)="updateTablePage($event)"
+        aria-label="Select page of candidate information">
+    </mat-paginator>
+</main>
+<router-outlet /> 

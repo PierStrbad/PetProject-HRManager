@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\helpers\\passwordhandler\\passwordcontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\helpers\\passwordhandler\\passwordcontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\helpers\\passwordhandler\\ipasswordcontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\helpers\\passwordhandler\\ipasswordcontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\helpers\\inputvalidator\\validateunathorizedinputs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\helpers\\inputvalidator\\validateunathorizedinputs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\helpers\\codegenerator\\icodegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\helpers\\codegenerator\\icodegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\helpers\\codegenerator\\codegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\helpers\\codegenerator\\codegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\role\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\role\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\role\\services\\rolehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\role\\services\\rolehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\interview\\interviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\interview\\interviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\interview\\services\\interviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\interview\\services\\interviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\emailsender\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\emailsender\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\candidate\\services\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\candidate\\services\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\hrmanagerapiwpostgersql\\entities\\candidate\\candidatefilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{490D5FFE-6BC4-4905-BAF9-9C213DE06C40}|HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL.csproj|solutionrelative:hrmanagerapiwpostgersql\\entities\\candidate\\candidatefilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.override.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\pst\\desktop\\hrmanagerremakewithpostgre\\hrmanagerapiwpostgersql\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PasswordControler.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\PasswordControler.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\PasswordControler.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\PasswordControler.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\PasswordControler.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:57:11.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPasswordControler.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\IPasswordControler.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\IPasswordControler.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\IPasswordControler.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Helpers\\PasswordHandler\\IPasswordControler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:57:10.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValidateUnathorizedInputs.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\InputValidator\\ValidateUnathorizedInputs.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Helpers\\InputValidator\\ValidateUnathorizedInputs.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\InputValidator\\ValidateUnathorizedInputs.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Helpers\\InputValidator\\ValidateUnathorizedInputs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:57:07.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICodeGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\ICodeGenerator.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\ICodeGenerator.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\ICodeGenerator.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\ICodeGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:57:04.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CODEGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\CODEGenerator.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\CODEGenerator.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\CODEGenerator.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Helpers\\CodeGenerator\\CODEGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:57:02.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleService.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:56:59.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoleHandler.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleHandler.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleHandler.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleHandler.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Role\\Services\\RoleHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:56:57.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InterviewController.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Interview\\InterviewController.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Interview\\InterviewController.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Interview\\InterviewController.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Interview\\InterviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:56:53.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InterviewService.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Interview\\Services\\InterviewService.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Interview\\Services\\InterviewService.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Interview\\Services\\InterviewService.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Interview\\Services\\InterviewService.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAnwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:56:48.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\EmailSender\\Service\\EmailService.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\EmailSender\\Service\\EmailService.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\EmailSender\\Service\\EmailService.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\EmailSender\\Service\\EmailService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:56:34.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CandidateService.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Candidate\\Services\\CandidateService.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Candidate\\Services\\CandidateService.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Candidate\\Services\\CandidateService.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Candidate\\Services\\CandidateService.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAjwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:56:22.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CandidateFilesController.cs",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "RelativeDocumentMoniker": "HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "RelativeToolTip": "HRManagerAPIwPostgerSQL\\Entities\\Candidate\\CandidateFilesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAWwCsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T08:11:55.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "docker-compose.dcproj",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-01T07:56:51.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-07-01T07:47:41.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "docker-compose.override.yml",
+              "DocumentMoniker": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\docker-compose.override.yml",
+              "RelativeDocumentMoniker": "docker-compose.override.yml",
+              "ToolTip": "C:\\Users\\pst\\Desktop\\HRManagerRemakeWithPostgre\\HRManagerAPIwPostgerSQL\\docker-compose.override.yml",
+              "RelativeToolTip": "docker-compose.override.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-07-01T07:43:47.367Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

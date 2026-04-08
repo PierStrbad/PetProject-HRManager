@@ -1,0 +1,335 @@
+/// SQL kod za kreiranje tablica unutar baze podataka /// test2
+
+CREATE TABLE roles(
+	id SERIAL PRIMARY KEY,
+	name VARCHAR(16) NOT NULL UNIQUE DEFAULT 'user'
+);
+
+CREATE TABLE accounts(
+	id SERIAL PRIMARY KEY,
+	role_id INTEGER NOT NULL REFERENCES roles(id),
+	firstname VARCHAR(20),
+	lastname VARCHAR(20),
+	accountname VARCHAR(20) NOT NULL UNIQUE,
+	accountemail VARCHAR(50) NOT NULL UNIQUE,
+	password VARCHAR(300) NOT NULL,
+	accountstatus VARCHAR(8) NOT NULL DEFAULT 'offline' CHECK ( accountstatus IN ('offline', 'online')),
+	accounthaspermission BOOLEAN NOT NULL DEFAULT FALSE
+);
+
+CREATE TABLE tokens(
+	id SERIAL PRIMARY KEY,
+	account_id INTEGER NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+	token VARCHAR(256) UNIQUE,
+	refreshtoken VARCHAR(256) UNIQUE,
+	refreshtoken_expirytime TIMESTAMP WITHOUT TIME ZONE NOT NULL
+);
+
+CREATE TABLE securitys (
+	id SERIAL PRIMARY KEY,
+	account_id INTEGER NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+	accountcode INTEGER NOT NULL CHECK( accountcode > 100000 AND accountcode < 999999),
+	hasauthenticator BOOLEAN NOT NULL DEFAULT FALSE
+);
+
+CREATE TABLE infoemails(
+	id SERIAL PRIMARY KEY,
+	masteraccount_id INTEGER NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+	username VARCHAR(30) NOT NULL UNIQUE,
+	password VARCHAR(300) NOT NULL UNIQUE,
+	sender VARCHAR(50) NOT NULL,
+	smptserver VARCHAR(50) NOT NULL,
+	port INTEGER NOT NULL CHECK ( port > 0)
+);
+
+CREATE TABLE candidates(
+    id SERIAL PRIMARY KEY,
+	created_by_account_id INTEGER NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+	updated_by_account_id INTEGER REFERENCES accounts(id) ON DELETE CASCADE,
+	firstname VARCHAR(20) NOT NULL,
+	lastname VARCHAR(20) NOT NULL,
+	email VARCHAR(50) NOT NULL UNIQUE,
+	date_of_birth DATE,
+	occupation VARCHAR(50),
+	employment VARCHAR(50),
+	level_of_education VARCHAR(50),
+	educationinstitution VARCHAR(50)
+)
+
+CREATE TABLE candidatedocuments (
+    id SERIAL PRIMARY KEY,
+	candidate_id INTEGER NOT NULL REFERENCES candidates(id) ON DELETE CASCADE,
+	filepath VARCHAR(256) NOT NULL,
+	documenttype VARCHAR(8)
+);
+
+CREATE TABLE interviews(
+    id SERIAL PRIMARY KEY,
+	created_by_account_id INTEGER NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+	updated_by_account_id INTEGER REFERENCES accounts(id) ON DELETE CASCADE,
+	interviw_of_candidate_id INTEGER NOT NULL REFERENCES candidates(id) ON DELETE CASCADE,
+	position VARCHAR(50) NOT NULL,
+	date_of_application DATE NOT NULL,
+	date_of_interview DATE NOT NULL,
+	comment VARCHAR(256),
+	interests VARCHAR(256),
+	grade VARCHAR(50),
+	employment BOOLEAN NOT NULL,
+	date_of_employment DATE
+);
+
+
+ /// INSERTING DATA INSIDE DATABASE ///
+
+INSERT INTO roles (name)
+VALUES
+    ('superadmin'), ('admin'), ('user');
+
+INSERT INTO accounts (role_id, firstname, lastname, accountname, accountemail, password, accountstatus, accounthaspermission) VALUES
+(1, 'John', 'Doe', 'john_doe', 'john.doe@example.com', 'hashedpassword1', 'online', TRUE),
+(1, 'Alice', 'Smith', 'alice_smith', 'alice.smith@example.com', 'hashedpassword2', 'offline', TRUE),
+(2, 'Bob', 'Johnson', 'bob_johnson', 'bob.johnson@example.com', 'hashedpassword3', 'online', FALSE),
+(2, 'Charlie', 'Brown', 'charlie_brown', 'charlie.brown@example.com', 'hashedpassword4', 'offline', FALSE),
+(3, 'David', 'Wilson', 'david_wilson', 'david.wilson@example.com', 'hashedpassword5', 'online', FALSE),
+(3, 'Emma', 'Taylor', 'emma_taylor', 'emma.taylor@example.com', 'hashedpassword6', 'offline', FALSE),
+(1, 'George', 'Miller', 'george_miller', 'george.miller@example.com', 'hashedpassword7', 'online', TRUE),
+(2, 'Sophia', 'Davis', 'sophia_davis', 'sophia.davis@example.com', 'hashedpassword8', 'offline', FALSE),
+(3, 'Isabella', 'Lopez', 'isabella_lopez', 'isabella.lopez@example.com', 'hashedpassword9', 'online', FALSE),
+(2, 'James', 'Martinez', 'james_martinez', 'james.martinez@example.com', 'hashedpassword10', 'offline', FALSE);
+
+INSERT INTO tokens (account_id, token, refreshtoken, refreshtoken_expirytime) VALUES
+(1, 'token1', 'refreshtoken1', '2024-12-06 12:00:00'),
+(2, 'token2', 'refreshtoken2', '2024-12-06 12:00:00'),
+(3, 'token3', 'refreshtoken3', '2024-12-06 12:00:00'),
+(4, 'token4', 'refreshtoken4', '2024-12-06 12:00:00'),
+(5, 'token5', 'refreshtoken5', '2024-12-06 12:00:00'),
+(6, 'token6', 'refreshtoken6', '2024-12-06 12:00:00'),
+(7, 'token7', 'refreshtoken7', '2024-12-06 12:00:00'),
+(8, 'token8', 'refreshtoken8', '2024-12-06 12:00:00'),
+(9, 'token9', 'refreshtoken9', '2024-12-06 12:00:00'),
+(10, 'token10', 'refreshtoken10', '2024-12-06 12:00:00');
+
+INSERT INTO securitys (account_id, accountcode, hasauthenticator) VALUES
+(1, 123456, TRUE),
+(2, 234567, TRUE),
+(3, 345678, FALSE),
+(4, 456789, FALSE),
+(5, 567890, TRUE),
+(6, 678901, FALSE),
+(7, 789012, TRUE),
+(8, 890123, FALSE),
+(9, 901234, TRUE),
+(10, 123890, FALSE);
+
+INSERT INTO infoemails (masteraccount_id, username, password, sender, smptserver, port) VALUES
+(1, 'john_doe_email', 'emailpassword1', 'john.doe@example.com', 'smtp.example.com', 587),
+(2, 'alice_smith_email', 'emailpassword2', 'alice.smith@example.com', 'smtp.example.com', 587),
+(3, 'bob_johnson_email', 'emailpassword3', 'bob.johnson@example.com', 'smtp.example.com', 587),
+(4, 'charlie_brown_email', 'emailpassword4', 'charlie.brown@example.com', 'smtp.example.com', 587),
+(5, 'david_wilson_email', 'emailpassword5', 'david.wilson@example.com', 'smtp.example.com', 587),
+(6, 'emma_taylor_email', 'emailpassword6', 'emma.taylor@example.com', 'smtp.example.com', 587),
+(7, 'george_miller_email', 'emailpassword7', 'george.miller@example.com', 'smtp.example.com', 587),
+(8, 'sophia_davis_email', 'emailpassword8', 'sophia.davis@example.com', 'smtp.example.com', 587),
+(9, 'isabella_lopez_email', 'emailpassword9', 'isabella.lopez@example.com', 'smtp.example.com', 587),
+(10, 'james_martinez_email', 'emailpassword10', 'james.martinez@example.com', 'smtp.example.com', 587);
+
+INSERT INTO candidates (created_by_account_id, updated_by_account_id, firstname, lastname, email, date_of_birth, occupation, employment, level_of_education, educationinstitution) VALUES
+(1, 2, 'Michael', 'Green', 'michael.green@example.com', '1990-05-15', 'Software Engineer', 'Employed', 'Master', 'Harvard University'),
+(2, 3, 'Jessica', 'Adams', 'jessica.adams@example.com', '1987-09-23', 'Data Analyst', 'Unemployed', 'Bachelor', 'MIT'),
+(3, 4, 'Chris', 'Martinez', 'chris.martinez@example.com', '1992-11-10', 'Designer', 'Employed', 'PhD', 'Stanford University'),
+(4, 5, 'Sarah', 'Scott', 'sarah.scott@example.com', '1985-03-05', 'Project Manager', 'Employed', 'Master', 'Oxford University'),
+(5, 6, 'Daniel', 'Lee', 'daniel.lee@example.com', '1994-07-18', 'Engineer', 'Unemployed', 'Bachelor', 'University of California'),
+(6, 7, 'Olivia', 'Harris', 'olivia.harris@example.com', '1991-12-01', 'Marketing Specialist', 'Employed', 'Master', 'Columbia University'),
+(7, 8, 'Ethan', 'Clark', 'ethan.clark@example.com', '1989-02-17', 'Web Developer', 'Employed', 'Bachelor', 'New York University'),
+(8, 9, 'Mia', 'Lewis', 'mia.lewis@example.com', '1993-04-20', 'Software Developer', 'Unemployed', 'PhD', 'UC Berkeley'),
+(9, 10, 'James', 'Walker', 'james.walker@example.com', '1990-08-30', 'HR Specialist', 'Employed', 'Master', 'University of Chicago'),
+(10, 1, 'Sophia', 'Young', 'sophia.young@example.com', '1995-01-05', 'Data Scientist', 'Unemployed', 'Bachelor', 'University of California');
+
+INSERT INTO interviews (created_by_account_id, updated_by_account_id, interviw_of_candidate_id, position, date_of_application, date_of_interview, comment, interests, grade, employment, date_of_employment) VALUES
+(1, 2, 1, 'Software Engineer', '2024-12-01', '2024-12-03', 'Strong candidate with great skills', 'AI, Programming', 'A', TRUE, '2024-12-10'),
+(2, 3, 2, 'Data Analyst', '2024-12-02', '2024-12-04', 'Good communication skills', 'Data Science', 'B', FALSE, NULL),
+(3, 4, 3, 'Designer', '2024-12-05', '2024-12-06', 'Creative with strong portfolio', 'Design, Art', 'A', TRUE, '2024-12-12'),
+(4, 5, 4, 'Project Manager', '2024-12-07', '2024-12-08', 'Experienced in project management', 'Management, Leadership', 'A', TRUE, '2024-12-15'),
+(5, 6, 5, 'Engineer', '2024-12-09', '2024-12-10', 'Has good technical skills', 'Engineering, Innovation', 'B', FALSE, NULL),
+(6, 7, 6, 'Marketing Specialist', '2024-12-11', '2024-12-12', 'Experienced in marketing campaigns', 'Marketing, Advertising', 'A', TRUE, '2024-12-20'),
+(7, 8, 7, 'Web Developer', '2024-12-13', '2024-12-14', 'Excellent coding skills', 'Web Development', 'B', FALSE, NULL),
+(8, 9, 8, 'Software Developer', '2024-12-15', '2024-12-16', 'Has experience with Python and JavaScript', 'Software, Development', 'A', TRUE, '2024-12-22'),
+(9, 10, 9, 'HR Specialist', '2024-12-17', '2024-12-18', 'Great understanding of HR processes', 'Human Resources', 'B', FALSE, NULL),
+(10, 1, 10, 'Data Scientist', '2024-12-19', '2024-12-20', 'Strong skills in data analysis', 'Data Science, Machine Learning', 'A', TRUE, '2024-12-25');
+
+
+
+/// UPITI ///  
+
+-- get each user role --
+
+SELECT accountname, roles.name
+FROM accounts, roles
+WHERE roles.id = accounts.role_id;
+
+
+ -- get role for specific user --
+
+SELECT accountname, roles.name
+FROM accounts, roles
+WHERE roles.id = accounts.role_id AND accounts.accountname = 'emma_taylor';
+
+
+
+ -- get security code for specific user --
+
+SELECT accountname, accountcode
+FROM securitys, accounts
+WHERE securitys.account_id = accounts.id AND accounts.accountname = 'emma_taylor';
+
+
+
+ -- get token for specific user --
+
+SELECT accountname, token
+FROM tokens, accounts
+WHERE tokens.account_id = accounts.id AND accounts.accountname = 'emma_taylor';
+
+
+
+ -- insert candidate --
+
+INSERT INTO candidates 
+(created_by_account_id, updated_by_account_id, firstname, lastname, email, date_of_birth, occupation, employment, level_of_education, educationinstitution, filepath) 
+VALUES
+(1, 2, 'Michael', 'Green', 'michael.green@example.com', '1990-05-15', 'Software Engineer', 'Employed', 'Master', 'Harvard University', '/files/candidate1.pdf');
+
+INSERT INTO interviews 
+(created_by_account_id, updated_by_account_id, interviw_of_candidate_id, position, date_of_application, date_of_interview, comment, interests, grade, employment, date_of_employment) 
+VALUES
+(1, 2, 1, 'Software Engineer', '2024-12-01', '2024-12-03', 'Strong candidate with great skills', 'AI, Programming', 'A', TRUE, '2024-12-10'),
+
+
+
+ -- update candidates info --
+
+UPDATE candidates
+SET firstname = 'Bartul', updated_by_user_id = '2' 
+WHERE id = 11;
+
+
+
+ -- get total number of pages required to display all candidates --
+
+SELECT CEILING(COUNT(*)::DECIMAL / 5::DECIMAL) AS total_pages
+FROM candidates;
+
+
+ -- get candidate on specific page --
+
+SELECT * 
+FROM candidates
+ORDER BY id LIMIT 5 --page size
+OFFSET 0; --first page
+
+SELECT * 
+FROM candidates
+ORDER BY id LIMIT 5 --page size
+OFFSET 0 + 5; --second page
+
+
+
+ -- search for all candidates that have name Bartul and surname Foster --
+
+SELECT *
+FROM candidates
+WHERE firstname = 'Bartul' OR lastname = 'Foster';
+
+
+ -- search for specific candidate -- 
+
+SELECT *
+FROM candidates
+WHERE firstname = 'Bartul' AND lastname = 'Prezime';
+
+
+
+
+ -- get specific user a position he applied for --
+
+SELECT firstname, lastname, position
+FROM candidates
+JOIN interviews ON interviews.interviw_of_candidate_id = candidates.id
+WHERE firstname = 'Bartul' AND lastname = 'Prezime'
+
+
+
+ -- gets email / email service info for specific user --
+
+SELECT username, password, sender, smptserver, port
+FROM infoemails
+where sender = 'nekimail@gmail.com';
+
+
+
+
+ -- get a list of candidates who were created by specific user --
+
+SELECT candidates.*
+FROM accounts
+JOIN roles ON roles.id = accounts.role_id
+JOIN candidates ON candidates.created_by_account_id = accounts.id
+WHERE accounts.accountname = 'emma_taylor';
+
+SELECT candidates.*
+FROM accounts, roles, candidates
+WHERE accounts.accountname = 'emma_taylor'
+AND roles.id = accounts.role_id
+AND candidates.created_by_account_id = accounts.id;
+
+
+
+ -- get a list of candidates who were updated by specific user --
+
+SELECT candidates.*
+FROM accounts
+JOIN roles ON roles.id = accounts.role_id
+JOIN candidates ON candidates.updated_by_account_id = accounts.id
+WHERE accounts.accountname = 'emma_taylor';
+
+SELECT candidates.*
+FROM accounts, roles, candidates
+WHERE accounts.accountname = 'emma_taylor'
+AND roles.id = accounts.role_id
+AND candidates.updated_by_account_id = accounts.id;
+
+
+
+ -- get a list of interview which were created by  specific user --
+
+SELECT interviews.*
+FROM accounts
+JOIN roles ON roles.id = accounts.role_id
+JOIN interviews ON interviews.updated_by_user_id = accounts.id
+WHERE accounts.accountname = 'bob_johnson';
+
+SELECT interviews.*
+FROM interviews, roles, accounts
+WHERE roles.id = accounts.role_id
+AND interviews.updated_by_account_id = accounts.id
+AND accounts.accountname = 'bob_johnson';
+
+
+
+ -- get a list of interviews which were updated by specific user --
+
+SELECT interviews.*
+FROM accounts
+JOIN roles ON roles.id = accounts.role_id
+JOIN interviews ON interviews.updated_by_account_id = accounts.id
+WHERE accounts.accountname = 'bob_johnson';
+
+SELECT interviews.*
+FROM interviews, roles, accounts
+WHERE roles.id = accounts.role_id
+AND interviews.updated_by_account_id = accounts.id
+AND accounts.accountname = 'bob_johnson';
+
+
+
+
